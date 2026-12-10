@@ -12,6 +12,14 @@ A DIY Eau de Parfum inspired by Dior Sauvage, built from its publicly listed not
 
 The full recipe is in [RECIPE.md](RECIPE.md): a 200-drop concentrate (35% top / 35% heart / 30% base) diluted to 55 ml at ~18.2% — true EDP strength — with a 2-week maceration, 1-week rest after dilution, and full safety notes.
 
+## Run
+
+```bash
+python3 main.py
+```
+
+Writes the full recipe to `/output/entry.txt` and prints a one-line summary.
+
 ## The recipe at a glance
 
 | Layer | Notes |
