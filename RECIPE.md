@@ -100,6 +100,7 @@ Try the recipe exactly as written first. If you make a second batch:
 - **Patch test first.** Put one spray on your inner forearm, wait 24 hours. Lavender and geranium contain linalool and geraniol, which are known allergens for a small number of people.
 - **18% is EDP strength, not a body spray.** Two to four sprays is plenty. Do not spray on broken skin, near eyes, or on children.
 - **Keep it away from flames** — perfumer's alcohol is flammable, and the finished bottle is mostly alcohol.
+- **Ventilate while you blend.** Work with a window open or in a ventilated room — concentrated aroma materials and alcohol vapour are strong in a closed space, and you want to smell the blend, not the fumes.
 - **Star anise and nutmeg are powerful.** The small doses here (4% and 3%) are deliberate; doubling them will make the scent medicinal rather than spicy.
 - **Store cool and dark.** Heat and light degrade citrus oils first — a bottle left on a sunny shelf will lose its bergamot in weeks.
 
